@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>¿Por qué fracasan los países? - México</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>¿Por qué fracasan los países?</h1>
+    <p>De Daron acemoglu y James robinson</p>
+  </header>
+
+  <main>
+    <section>
+        <h2>Que es el capitalismo?</h2>
+        <p>El capitalismo es un sistema económico y social basado en la propiedad privada de los medios de producción (como fábricas, tierras, <br>
+            empresas) y en la búsqueda de ganancias. a través dela través del intercambio en mercados libres .</p>
+            <ul>
+                <li><strong>Propiedad privada:</strong> Las personas o empresas, no el Estado, son dueñas de los recursos y negocios.</li>
+                <li><strong>Libre mercado:</strong> Los precios y la producción se deciden por la oferta y la demanda, con poca intervención del gobierno.</li>
+                <li><strong>Lucro o ganancia:</strong> El objetivo principal de las empresas es ganar dinero.</li>
+                <li><strong>Competencia:</strong> Las empresas compiten entre sí para vender más y atraer clientes, lo cual impulsa la innovación.</li>
+              </ul>
+      <h2>📜 ¿De qué trata el libro?</h2>
+      <p>
+        El libro sostiene que la principal razón por la que unos países son ricos y otros pobres
+        no es la geografía, la cultura o la ignorancia, sino las 
+        <strong>instituciones políticas y económicas</strong>. 
+        Según los autores, los países que tienen 
+        <strong>instituciones inclusivas</strong> (que permiten la participación amplia de la población, 
+        garantizan derechos de propiedad y fomentan la innovación) tienden a prosperar. 
+        En cambio, aquellos con <strong>instituciones extractivas</strong> 
+        (que concentran el poder y la riqueza en manos de unos pocos, y excluyen a la mayoría) 
+        tienden al estancamiento y al fracaso.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>🏛️ Instituciones inclusivas vs extractivas</h2>
+      <p><strong>Instituciones inclusivas:</strong> Permiten la participación de todos, protegen derechos y fomentan la innovación.</p>
+      <img src="cemex.jpg" alt="">
+      <p><strong>Instituciones extractivas:</strong> Concentración del poder y riqueza en una élite. Limitan el desarrollo del resto.</p>
+      <img src="carso.jpg" alt="">
+    </section>
+
+    <section>
+      <h2>📊 Gráfico: Instituciones en México</h2>
+      <canvas id="graficoMexico" width="400" height="200"></canvas>
+    </section>
+
+
+    <section class="card">
+      <h2>🇲🇽 ¿Y México?</h2>
+      <p>México tiene una mezcla institucional, pero aún persisten muchos elementos extractivos: corrupción, impunidad, desigualdad educativa y concentración del poder.</p>
+    </section>
+
+    <section>
+      <h2> Mini Cuestionario</h2>
+      <p>¿Qué tipo de instituciones crees que predominan en México?</p>
+      <button onclick="mostrarResultado(true)">Inclusivas</button>
+      <button onclick="mostrarResultado(false)">Extractivas</button>
+      <div id="resultado" class="resultado"></div>
+    </section>
+
+    <section>
+        <p>¿Existen derechos de propiedad seguros en el país?</p>
+      <button onclick="mostrarResultado2(true)">Si</button>
+      <button onclick="mostrarResultado2(false)">No</button>
+      <div id="resultado2" class="resultado2"></div>
+
+    </section>
+
+    <section>
+
+        <p>¿Hay un sistema político pluralista que limite el poder de las élites?</p>
+      <button onclick="mostrarResultado3(true)">Si</button>
+      <button onclick="mostrarResultado3(false)">No</button>
+      <div id="resultado3" class="resultado3"></div>
+
+    </section>
+
+    <section>
+      <p>¿El país tiene acceso a educación y oportunidades económicas para la mayoría de su población?</p>
+      <button onclick="mostrarResultado4('sí')">Sí</button>
+      <button onclick="mostrarResultado4('a veces')">A veces</button>
+      <button onclick="mostrarResultado4('regularmente')">Regularmente</button>
+      <button onclick="mostrarResultado4('no')">No</button>
+
+     <div id="resultado4" class="resultado4"></div>   
+    </section>
+
+    <section>
+      <p>¿Se han experimentado coyunturas críticas o situaciones que hayan permitido cambios institucionales significativos?</p>
+      <button onclick="mostrarResultado5(true)">Si</button>
+      <button onclick="mostrarResultado5(false)">No</button>
+      <div id="resultado5" class="resultado5"></div>
+
+      <section class="card">
+        <h2>Reforma Institucional Progresiva</h2>
+        <p>Una reforma institucional progresivamees un cambio o conjunto de cambios en las instituciones de un país, <br>
+             organización o sistema que busca mejorarlas de manera gradual y sostenida , con el objetivo de lograr mayor <br>
+             equidad, justicia social, eficiencia o participación ciudadana .</p>
+        <ol>
+          <li><strong>Estado de Derecho:</strong> Autonomía del poder judicial, uso de tecnología para la transparencia.</li>
+          <li><strong>Educación:</strong> Reforma con enfoque en pensamiento crítico y acceso rural.</li>
+          <li><strong>Participación ciudadana:</strong> Presupuestos participativos, plataformas digitales.</li>
+          <li><strong>Disolución o disminusion de redes extractivas:</strong> Auditorías ciudadanas, reforma fiscal progresiva.</li>
+          <li><strong>Coyunturas críticas (cambios importantes):</strong> Utilizar momentos de crisis para generar reformas profundas.</li>
+        </ol>
+        <h2>¿Como lograrlo?</h2>
+        <ul>
+            <li>Invertir mas en educación para la poblacion en general</li>
+            <li>Implementarlo poco a poco</li>
+            <li>Evitar la division politica en la poblacion</li>
+            <li>Desarrollo de reformas que ayuden y protejan</li>
+            <li>Constancia y monitoreo</li>
+          </ul>
+      </section>
+
+    </section>
+    <div style="text-align:center; margin-top:2rem;">
+        <a href="index.html">
+          <button>Ir al inicio</button>
+        </a>
+      </div>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>

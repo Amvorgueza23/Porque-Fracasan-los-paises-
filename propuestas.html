@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Propuestas para México</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌍 Propuesta para el Cambio Institucional en México</h1>
+  </header>
+
+  <main>
+    <nav class="menu">
+      <a href="inicio.html">Inicio</a>
+      <a href="index.html">Análisis</a>
+      <a href="autores.html">Autores</a>
+    </nav>
+
+    <section class="card">
+      <h2>🌱 Reforma Institucional Progresiva</h2>
+      <ol>
+        <li><strong>Estado de Derecho:</strong> Autonomía del poder judicial, uso de tecnología para la transparencia.</li>
+        <li><strong>Educación:</strong> Reforma con enfoque en pensamiento crítico y acceso rural.</li>
+        <li><strong>Participación ciudadana:</strong> Presupuestos participativos, plataformas digitales.</li>
+        <li><strong>Disolución de redes extractivas:</strong> Auditorías ciudadanas, reforma fiscal progresiva.</li>
+        <li><strong>Coyunturas críticas:</strong> Utilizar momentos de crisis para generar reformas profundas.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>📊 Comparativa institucional</h2>
+      <canvas id="graficoPropuesta" width="400" height="300"></canvas>
+      <div style="margin-top: 1.5rem;">
+        <h3>📋 Explicación del gráfico</h3>
+        <p>Este gráfico de radar compara la <strong>situación institucional actual de México</strong> (en rojo) con una <strong>propuesta ideal</strong> (en azul) basada en instituciones inclusivas. Cada eje representa un aspecto clave:</p>
+        <ul>
+          <li><strong>Justicia:</strong> independencia judicial y cumplimiento del estado de derecho.</li>
+          <li><strong>Educación:</strong> acceso equitativo y calidad educativa.</li>
+          <li><strong>Participación:</strong> nivel de influencia ciudadana en las decisiones públicas.</li>
+          <li><strong>Transparencia:</strong> claridad en la gestión pública y lucha contra la corrupción.</li>
+          <li><strong>Equidad Económica:</strong> igualdad de oportunidades y distribución justa de la riqueza.</li>
+        </ul>
+        <p>El objetivo es visualizar la brecha entre lo que existe y lo que se busca construir para lograr un desarrollo inclusivo y sostenible.</p>
+      </div>
+    </section>
+
+    <div style="text-align:center; margin-top:2rem;">
+      <a href="index.html">
+        <button>Volver al análisis principal</button>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const ctx = document.getElementById('graficoPropuesta').getContext('2d');
+    new Chart(ctx, {
+      type: 'radar',
+      data: {
+        labels: ['Justicia', 'Educación', 'Participación', 'Transparencia', 'Equidad Económica'],
+        datasets: [
+          {
+            label: 'Situación Actual',
+            data: [2, 3, 2, 2, 2],
+            backgroundColor: 'rgba(255, 99, 132, 0.2)',
+            borderColor: 'rgba(255, 99, 132, 1)',
+            borderWidth: 1
+          },
+          {
+            label: 'Propuesta Ideal',
+            data: [5, 5, 5, 5, 5],
+            backgroundColor: 'rgba(75, 192, 192, 0.2)',
+            borderColor: 'rgba(75, 192, 192, 1)',
+            borderWidth: 1
+          }
+        ]
+      },
+      options: {
+        scales: {
+          r: {
+            suggestedMin: 0,
+            suggestedMax: 5
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
